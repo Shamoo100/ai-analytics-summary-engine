@@ -1,0 +1,10 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+pandas==2.2.2
+sqlalchemy==2.1.2
+psycopg2-binary==2.9.7
+python-dotenv==1.0.0
+openai==1.0.0
+streamlit==1.25.0
+langchain==0.0.280
+faiss-cpu==1.7.4

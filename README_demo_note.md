@@ -1,0 +1,1 @@
+Run `docker-compose -f docker/docker-compose.yml up --build` to start Postgres and the app container. The app container runs a placeholder script. Replace src/app_start.py or run uvicorn src.main_api:app --host 0.0.0.0 --port 8000
